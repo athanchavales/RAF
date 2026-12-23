@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Spitfire squadron</title>
-<meta name="claude:search" content="A vertical arcade shoot 'em up set in the Second World War, played in the browser. The player flies a Spitfire over Malta, the Western Desert and an Atlantic storm against Bf 109s, Stukas, Fw 190s and Ju 88s, collecting power-ups and fighting three large bosses. Bright top-down illustrated look, keyboard or touch, three difficulty levels. Also: shmup, WW2 plane shooter, 1942-style.">
+<meta name="claude:search" content="A vertical arcade shoot 'em up set in the Second World War, played in the browser. The player flies a Spitfire over Malta, the Western Desert and an Atlantic storm against Bf 109s, Stukas, Fw 190s and Ju 88s, collecting power-ups and fighting three large bosses. Realistic top-down look with lit aircraft, smoke and clouds, keyboard or touch, three difficulty levels. Also: shmup, WW2 plane shooter, 1942-style.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700&family=Oswald:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,7 +21,7 @@
       <div><dt>M</dt><dd>Sound on or off</dd></div>
       <div><dt>Touch or mouse</dt><dd>Drag anywhere to steer</dd></div>
     </dl>
-    <p>Only the small white dot on your plane can be hit. The wings are safe.</p>
+    <p>Only the small white dot on the cockpit can be hit. The wings are safe.</p>
   </aside>
   <div id="cab">
     <canvas id="game" tabindex="-1" aria-label="Spitfire squadron game screen"></canvas>
@@ -40,7 +40,7 @@
         <label><input type="radio" name="d" id="d-hard" value="hard"><span>Hard</span></label>
       </fieldset>
       <label class="check"><input type="checkbox" id="auto" checked> Auto-fire</label>
-      <div id="row"><button id="mGo">Take off</button><button id="mAlt" class="alt" hidden>Main menu</button></div>
+      <div id="row"><button id="mGo" disabled>Preparing aircraft</button><button id="mAlt" class="alt" hidden>Main menu</button></div>
       <p id="mBest"></p>
     </div>
   </div>
@@ -50,6 +50,7 @@
   </aside>
 </main>
 
+<script src="art.js"></script>
 <script src="game.js"></script>
 </body>
 </html>

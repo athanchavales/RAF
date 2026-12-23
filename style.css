@@ -3,11 +3,11 @@
 /* ---------- Colours and basics ---------- */
 :root {
   color-scheme: dark;
-  --deep: #06343c;
-  --panel: #0b4853;
-  --cream: #fff3d6;
-  --sun: #ffc93c;
-  --red: #e8412f;
+  --deep: #1f241b;
+  --panel: #2c3226;
+  --cream: #ece4cf;
+  --sun: #d8b65a;
+  --red: #a5392b;
 }
 
 * {
@@ -28,8 +28,8 @@ body {
 }
 
 h1,h2,button,.big {
-  font-family: "Lilita One",Impact,sans-serif;
-  font-weight: 400;
+  font-family: Oswald,"Arial Narrow",Impact,sans-serif;
+  font-weight: 600;
   line-height: 1.05;
 }
 
@@ -44,21 +44,21 @@ button {
   min-height: 48px;
   padding: 8px 24px;
   border: 0;
-  border-radius: 12px;
+  border-radius: 4px;
   background: var(--sun);
   color: #3a2100;
-  box-shadow: 0 5px 0 #c4821a;
+  box-shadow: 0 5px 0 #8a6f2c;
   cursor: pointer;
 }
 
 button:active {
   transform: translateY(4px);
-  box-shadow: 0 1px 0 #c4821a;
+  box-shadow: 0 1px 0 #8a6f2c;
 }
 
 button.alt {
   background: var(--cream);
-  box-shadow: 0 5px 0 #bfa877;
+  box-shadow: 0 5px 0 #9b947e;
 }
 
 :focus-visible {
@@ -82,6 +82,7 @@ main {
   height: 100%;
   display: grid;
   grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+  grid-template-rows: minmax(0,1fr);
 }
 
 aside {
@@ -117,7 +118,7 @@ aside dt {
 }
 
 aside dd {
-  color: #bfe0dc;
+  color: #b9bda6;
   line-height: 1.35;
 }
 
@@ -136,7 +137,7 @@ aside dd {
 
 .item span {
   display: block;
-  color: #bfe0dc;
+  color: #b9bda6;
 }
 
 #cab {
@@ -150,6 +151,9 @@ aside dd {
 
 #game {
   display: block;
+  position: absolute;
+  inset: 0;
+  margin: auto;
   touch-action: none;
   outline: 0;
 }
@@ -180,7 +184,7 @@ aside dd {
   min-height: 0;
   padding: 0;
   border-radius: 50%;
-  background: #06343cb0;
+  background: #1f241bb0;
   box-shadow: none;
   color: var(--cream);
   display: grid;
@@ -202,7 +206,7 @@ aside dd {
   padding: 0;
   background: var(--red);
   color: #fff;
-  box-shadow: 0 5px 0 #8e1d12;
+  box-shadow: 0 5px 0 #5f1d15;
   font-size: 17px;
   display: none;
 }
@@ -224,18 +228,18 @@ aside dd {
   text-align: center;
   padding: 20px 20px clamp(20px,5vh,52px);
   overflow: auto;
-  background: linear-gradient(#06343c00 44%,#06343ce6 66%);
+  background: linear-gradient(#1f241b00 44%,#1f241be6 66%);
 }
 
 #menu.mid {
   justify-content: center;
-  background: #06343cd9;
+  background: #1f241bd9;
 }
 
 #menu h1 {
-  font-size: clamp(38px,min(8vh,10.5vw),64px);
+  font-size: clamp(38px,min(8vh,10vw),52px);
   color: var(--cream);
-  text-shadow: 0 5px 0 #06343c;
+  text-shadow: 0 5px 0 #1f241b;
 }
 
 #menu p {
@@ -256,8 +260,8 @@ aside dd {
 
 fieldset {
   display: flex;
-  background: #06343c;
-  border-radius: 12px;
+  background: #1f241b;
+  border-radius: 4px;
   padding: 4px;
 }
 
@@ -287,13 +291,13 @@ fieldset span {
   place-items: center;
   min-height: 44px;
   padding: 0 18px;
-  border-radius: 9px;
+  border-radius: 3px;
   font-weight: 700;
 }
 
 fieldset input:checked+span {
   background: var(--cream);
-  color: #06343c;
+  color: #1f241b;
 }
 
 fieldset input:focus-visible+span {
@@ -317,4 +321,9 @@ fieldset input:focus-visible+span {
 #guide {
   display: grid;
   gap: 12px;
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: progress;
 }
